@@ -1,0 +1,86 @@
+# Flutter
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+pubspec.lock
+
+# Android
+/android/app/debug
+/android/app/profile
+/android/app/release
+/android/.gradle
+/android/gradle
+/android/local.properties
+/android/.idea
+/android/**/*.iml
+/android/**/*.apk
+/android/**/*.jks
+/android/**/*.keystore
+/android/app/**.jks
+/android/app/**.keystore
+
+# iOS
+/ios/.symlinks/
+/ios/.generated/
+/ios/Flutter/Flutter.podspec
+/ios/Flutter/Flutter.framework
+/ios/Flutter/Flutter.xcframework
+/ios/Flutter/generated.xcconfig
+/ios/Flutter/ephemeral/
+/ios/Flutter/.last_build_id
+/ios/.idea/
+/ios/**/*.iml
+/ios/**/*.podspec.json
+/ios/Pods/
+/ios/Podfile.lock
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcworkspace/xcuserdata/
+*.xcworkspace/
+!**/ios/**/*.xcworkspace/contents.xcworkspacedata
+/ios/**/*.xcworkspace/xcuserdata/
+**/xcshareddata/WorkspaceSettings.xcsettings
+
+# Web
+/web/packages
+
+# Symbolic links
+link
+
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+*.swp
+*.swo
+*~
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may want to be tracked by git if you want to share the launch configuration with team members,
+# but it's recommended to not include it in version control.
+#.vscode/
+
+# Coverage
+coverage/
+
+# Exceptions to above rules.
+!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+!/dev/ci/**/packages_test.dart
